@@ -1,0 +1,558 @@
+/* ===========================
+   styles.css — Combined file
+   =========================== */
+
+/* --------- Theme variables --------- */
+:root{
+  --bg: #241b1d;            /* dark background for hero base (not used for all sections) */
+  --accent: #cf8b43;        /* warm gold accent */
+  --muted: #cfc6c6;         /* general muted text for dark headers */
+  --card: #2f2628;
+  --contact-bg: #eae3d8;    /* soft beige used for contact/works/about panels */
+}
+
+/* --------- Global / Reset --------- */
+*{ box-sizing: border-box; }
+html,body{ height:100%; }
+body{
+  margin:0;
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg, #1f191a 0%, #2a2123 100%); /* default dark background used by hero area */
+  color: var(--muted);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+}
+
+/* container width helper */
+.container{
+  width: min(1150px, 92%);
+  margin: 0 auto;
+}
+
+/* --------- Header --------- */
+/* ===== Sticky Navbar ===== */
+.site-header {
+  position: sticky;       /* makes it stick */
+  top: 0;                 /* stick to top */
+  z-index: 9999;          /* stay above all sections */
+  width: 100%;
+
+  background: rgba(24, 19, 20, 0.95); /* solid dark background */
+  backdrop-filter: blur(8px);         /* modern glass effect */
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+
+  padding: 16px 0;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand{
+  font-weight:700;
+  letter-spacing:0.6px;
+  color:var(--muted);
+  font-size:18px;
+}
+.brand .accent{ color: var(--accent); margin-left:6px; font-weight:800; }
+
+.nav a{
+  color:var(--muted);
+  text-decoration:none;
+  margin-left:18px;
+  font-weight:600;
+  font-size:14px;
+}
+.nav a.btn-outline{
+  border:1px solid rgba(255,255,255,0.08);
+  padding:8px 12px;
+  border-radius:6px;
+}
+.nav a:hover{ color: white; }
+
+/* --------- Hero (intro) --------- */
+.hero{
+  padding:70px 0 110px;
+  position:relative;
+  overflow:hidden;
+  background-image:
+    linear-gradient(120deg, rgba(255,255,255,0.02) 0%, transparent 40%),
+    linear-gradient(240deg, rgba(0,0,0,0.15), transparent 40%);
+}
+
+/* two-column layout for hero */
+.hero-grid{
+  display:grid;
+  grid-template-columns: 1fr 420px;
+  gap: 40px;
+  align-items:center;
+}
+
+/* hero left */
+.hello{
+  margin:0;
+  color: #d6cfcf;
+  font-weight:400;
+  letter-spacing:0.6px;
+}
+.hero-name{
+  font-size:56px;
+  color:#fff;
+  margin:10px 0;
+  line-height:1;
+  font-weight:700;
+  letter-spacing: -1px;
+}
+.hero-role{
+  color:var(--accent);
+  font-size:20px;
+  margin:8px 0 18px;
+  font-weight:600;
+}
+
+/* CTAs */
+.hero-ctas a{
+  display:inline-block;
+  text-decoration:none;
+  padding:12px 20px;
+  margin-right:12px;
+  border-radius:8px;
+  font-weight:600;
+}
+.btn-primary{
+  background: linear-gradient(90deg, var(--accent), #eab46a);
+  color:#111;
+  box-shadow: 0 6px 18px rgba(203,139,67,0.18);
+}
+.btn-ghost{
+  color:var(--muted);
+  border:1px solid rgba(255,255,255,0.06);
+  background: transparent;
+}
+
+/* hero right - portrait */
+.hero-right{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+}
+.portrait{
+  width:380px;
+  max-width:100%;
+  height:auto;
+  border-radius:12px;
+  object-fit:cover;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+  transform: translateY(6px);
+  border: 6px solid rgba(255,255,255,0.02);
+}
+
+/* decorative dots */
+.dots-pattern{
+  position:absolute;
+  right:-8%;
+  top:40px;
+  width:480px;
+  height:240px;
+  background-image:
+    radial-gradient(circle at 10px 10px, rgba(255,255,255,0.03) 2px, transparent 3px),
+    radial-gradient(circle at 30px 30px, rgba(255,255,255,0.02) 2px, transparent 3px);
+  opacity:0.6;
+  transform: rotate(-8deg);
+  pointer-events:none;
+}
+
+/* --------- Section common --------- */
+.section{
+  padding:80px 0;
+}
+
+/* --------- ABOUT (light panel for readability) --------- */
+.about-section {
+  background: #faf8f5; /* light panel matching works section */
+  color: #2f2a2a;      /* readable dark text on light background */
+  padding: 80px 0;
+}
+.about-inner{
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 40px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.about-meta{
+  display:flex;
+  gap:18px;
+  align-items: baseline;
+  margin-bottom: 8px;
+}
+.about-year{
+  font-family: "Georgia", serif;
+  color: #bdb1a6;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+.about-heading{
+  font-family: "Georgia", serif;
+  font-size: 44px;
+  margin:0;
+  color: #111;
+  letter-spacing: -0.6px;
+}
+
+.about-lead{
+  font-size:18px;
+  color:#3a3434;
+  margin: 12px 0 18px;
+  line-height:1.6;
+}
+.about-body{
+  color:#3a3434;
+  line-height:1.7;
+  margin:0 0 18px;
+  font-size:15px;
+}
+.about-list{
+  list-style: none;
+  padding:0;
+  margin:0;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  color:#504a49;
+  font-size:14px;
+}
+.about-list li strong{ color: #111; }
+
+.about-right{
+  position: relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height: 320px;
+}
+.decor-circle{
+  position:absolute;
+  width:260px;
+  height:260px;
+  border-radius:50%;
+  background: radial-gradient(circle at 30% 30%, rgba(0,0,0,0.03), rgba(0,0,0,0.01));
+  transform: translateY(-8%);
+  z-index:1;
+  filter: blur(4px);
+}
+.about-photo{
+  width:260px;
+  height:320px;
+  object-fit:cover;
+  border-radius:6px;
+  box-shadow: 0 22px 40px rgba(17,17,17,0.12);
+  border: 6px solid rgba(255,255,255,0.6);
+  position:relative;
+  z-index:2;
+}
+
+/* --------- WORKS / PROJECTS --------- */
+.works-section {
+  background: #faf8f5;
+  color: #2f2a2a;
+  padding: 80px 0;
+}
+.works-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+.works-title {
+  font-family: "Georgia", serif;
+  font-size: 40px;
+  margin-bottom: 10px;
+  color: #111;
+}
+.works-sub {
+  font-size: 15px;
+  color: #6a6161;
+  line-height: 1.6;
+}
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px;
+}
+.work-card {
+  background: white;
+  padding: 28px;
+  border-radius: 10px;
+  border: 1px solid rgba(0,0,0,0.06);
+  box-shadow: 0 18px 30px rgba(17,17,17,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.work-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 26px 38px rgba(17,17,17,0.12);
+}
+.work-title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  color: #111;
+  font-weight: 700;
+}
+.work-desc {
+  margin: 0 0 12px;
+  color: #5d5454;
+  line-height: 1.6;
+  font-size: 15px;
+}
+.work-tech {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+/* --------- Buffalo contact (icon grid) --------- */
+/* ---------- Contact (centered icon grid) ---------- */
+.buffalo-icons {
+  display: flex;
+  justify-content: center;   /* centralize the whole group */
+  gap: 36px;                 /* space between items */
+  flex-wrap: wrap;           /* wrap on small screens */
+  margin-top: 18px;
+}
+
+/* fixed-width centered column for each item */
+.buffalo-item {
+  width: 220px;              /* same width for consistent alignment */
+  min-width: 160px;          /* prevents being too small on narrow screens */
+  display: flex;
+  flex-direction: column;
+  align-items: center;       /* center everything horizontally */
+  text-align: center;        /* center text inside */
+  gap: 8px;
+}
+
+/* circle icon centered */
+.icon-circle {
+  width: 74px;
+  height: 74px;
+  background: rgba(0,0,0,0.05);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  margin: 0;                 /* remove default spacing */
+  box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+}
+
+/* small uppercase label under the icon */
+.label {
+  font-size: 12px;
+  color: #9b938f;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 6px;
+}
+
+/* clickable value (email/phone/link) centered and wrapped */
+.value {
+  display: inline-block;     /* so text-align:center works reliably */
+  max-width: 100%;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  margin-top: 6px;
+  word-break: break-word;    /* wrap long emails or links */
+}
+
+/* hover focus for accessibility */
+.value:hover,
+.value:focus {
+  text-decoration: underline;
+  outline: none;
+}
+
+/* responsive tweaks */
+@media (max-width:840px){
+  .buffalo-item { width: 180px; gap:6px; }
+  .icon-circle { width:64px; height:64px; font-size:22px; }
+}
+
+@media (max-width:480px){
+  .buffalo-icons { gap: 20px; }
+  .buffalo-item { width: 140px; min-width: 120px; }
+  .icon-circle { width:56px; height:56px; font-size:20px; }
+  .buffalo-title { font-size: 30px; }
+}
+
+
+
+/* ---------- Contact Section ---------- */
+.contact-buffalo {
+  background: #111;
+  text-align: center;
+  padding: 100px 0 80px;   /* extra top padding pushes title to center visually */
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* horizontally center everything */
+  justify-content: center; /* vertically center content within section */
+}
+
+.buffalo-title {
+  font-size: 38px;
+  font-weight: 700;
+  margin: 0 auto 10px;     /* auto centers horizontally */
+  color: #6c6663;
+}
+
+.buffalo-sub {
+  margin: 0 auto 40px;     /* centers the subtitle block */
+  color: #6c6663;
+  font-size: 16px;
+  max-width: 600px;        /* makes subtitle look centered and clean */
+}
+
+
+/* ========== Certifications ========== */
+.cert-section {
+  background: #faf8f5; /* matches works/about panels */
+  padding: 80px 0 100px;
+  color: #2f2a2a;
+  text-align: left;
+}
+.section-heading {
+  font-family: "Georgia", serif;
+  font-size: 36px;
+  color: #111;
+  margin-bottom: 6px;
+}
+.section-sub {
+  color: #6a6161;
+  margin-bottom: 28px;
+  font-size: 15px;
+}
+
+/* grid */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+/* card */
+.cert-card {
+  background: linear-gradient(180deg, #fff 0%, #fbfbfb 100%);
+  border-radius: 12px;
+  padding: 16px;
+  display: grid;
+  grid-template-columns: 64px 1fr 48px;
+  gap: 14px;
+  align-items: center;
+  border: 1px solid rgba(0,0,0,0.06);
+  box-shadow: 0 16px 30px rgba(17,17,17,0.06);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+/* hover/focus */
+.cert-card:hover,
+.cert-card:focus-within {
+  transform: translateY(-6px);
+  box-shadow: 0 26px 40px rgba(17,17,17,0.10);
+}
+
+/* left logo */
+.cert-left { display:flex; align-items:center; justify-content:center; }
+.cert-logo {
+  width:48px;
+  height:48px;
+  object-fit:contain;
+  border-radius:8px;
+  background: transparent;
+}
+
+/* main text */
+.cert-body { }
+.cert-title {
+  margin:0;
+  font-size:16px;
+  color:#111;
+  font-weight:700;
+  line-height:1.2;
+}
+.cert-issuer {
+  margin:6px 0 0;
+  color:#6a6161;
+  font-size:13px;
+}
+
+/* verify badge (right) */
+.cert-badge {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:40px;
+  height:40px;
+  border-radius:10px;
+  background: linear-gradient(135deg, rgba(207,139,67,0.12), rgba(207,139,67,0.18));
+  color: #111;
+  text-decoration:none;
+  font-weight:700;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.cert-badge:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 10px 18px rgba(207,139,67,0.12);
+}
+
+/* small screens */
+@media (max-width:1100px){
+  .cert-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width:900px){
+  .cert-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width:520px){
+  .cert-grid { grid-template-columns: 1fr; }
+  .cert-card { grid-template-columns: 56px 1fr 40px; padding:14px; }
+  .cert-logo { width:40px; height:40px; }
+  .cert-title { font-size:15px; }
+}
+
+/* Certification View Button */
+.cert-btn {
+  justify-self: end;
+  margin-right: 18px;
+  padding: 8px 16px;
+  background: transparent;
+  border: 2px solid var(--accent);
+  color: #111;
+  font-weight: 600;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 13px;
+  transition: all 0.18s ease;
+  white-space: nowrap;
+}
+
+.cert-btn:hover {
+  background: var(--accent);
+  color: #111;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(207,139,67,0.25);
+}
+
+/* Responsive adjustment */
+@media (max-width: 520px) {
+  .cert-btn {
+    justify-self: start;
+    margin: 12px 0 0 0;
+  }
+}
+

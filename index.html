@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Noora — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand"><span class="accent">.</span></div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#works">Works</a>
+        <a href="#contact" class="btn-outline">Let's Talk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <p class="hello">Hi There, I am Noora Syrajudeen</p>
+          <h1 class="hero-name">Noora Syrajudeen</h1>
+          <p class="hero-role">An enthusiastic fresher with a strong learning mindset, ready to take on any role that helps me grow and add value</p>
+          <div class="hero-ctas">
+            <!-- inside .hero-grid, after .hero-left -->
+        
+
+            <a href="#works" class="btn-primary">View Works</a>
+            <a href="#contact" class="btn-ghost">Contact Me</a>
+          </div>
+        </div>
+
+        
+      </div>
+
+      <!-- subtle decorative pattern -->
+      <div class="dots-pattern" aria-hidden="true"></div>
+    </section>
+
+    <!-- example sections for context -->
+
+
+    <section id="about" class="section about-section" aria-labelledby="about-heading">
+  <div class="container about-inner">
+
+    <div class="about-left">
+      <div class="about-meta">
+ 
+        <h2 id="about-heading" class="about-heading">About Me</h2>
+      </div>
+
+      <p class="about-lead">
+        Hi — I’m <strong>Noora Syrajudeen</strong>, an MCA fresher with a strong interest in technology and problem-solving. I enjoy learning new tools, exploring different domains, and applying my skills to real-world projects. Even though I’m at the start of my career, I’m driven, adaptable, and always excited to take on new challenges.
+      </p>
+
+      <p class="about-body">
+        During my academic journey, I’ve worked on projects across software development, data analysis, and web technologies, which helped me build a solid foundation and a curiosity to keep improving. I believe in continuous learning, clean work, and giving my best in everything I do.
+
+I am open to opportunities across multiple roles—whether it’s development, data, testing, UI/UX, or any field where I can learn fast and contribute meaningfully. My goal is to grow as a professional while adding value to the team and organization I work with.
+      </p>
+
+      <ul class="about-list">
+        <li><strong>Degree</strong> — MCA (Master of Computer Applications)</li>
+        <li><strong>Specialization</strong> — Data Science</li>
+        <li><strong>Status</strong> — Fresher</li>
+        <li><strong>Tools</strong> — Python · Java · SQL · HTML/CSS · Power BI</li>
+        <li><strong>Goal</strong> — To gain hands-on experience, grow as a professional, and contribute meaningfully to an organization.</li>
+      </ul>
+    </div>
+
+    <!-- optional right column (portrait). Uncomment and add image file if you want it -->
+    <!--
+    <div class="about-right">
+      <div class="decor-circle" aria-hidden="true"></div>
+      <img src="about-me.jpg" alt="Noora portrait" class="about-photo">
+    </div>
+    -->
+
+  </div>
+</section>
+
+
+
+
+<section id="works" class="section works-section">
+  <div class="container">
+
+    <div class="works-header">
+      <h2 class="works-title">My Work</h2>
+      <p class="works-sub">
+        A selection of academic and personal projects I’ve built while learning development and data science.
+      </p>
+    </div>
+
+    <div class="works-grid">
+
+      <!-- Project 1 -->
+      <article class="work-card" aria-labelledby="workX">
+        <div class="work-text">
+          <h3 class="work-title">Machine & Worker Rental Website</h3>
+          <p class="work-desc">
+            A web-based platform built using Python and a simple HTML/CSS front end,
+            where users can browse and rent machinery or hire skilled workers.
+          </p>
+          <p class="work-tech">Tech: Python · HTML · CSS</p>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="work-card" aria-labelledby="workX">
+        <div class="work-text">
+          <h3 class="work-title">Library Management System</h3>
+          <p class="work-desc">
+            A complete library solution developed using RavenDB as the NoSQL database,
+            featuring book inventory, user borrowing, and admin actions.
+          </p>
+          <p class="work-tech">Tech: RavenDB · Python</p>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="work-card" aria-labelledby="workX">
+        <div class="work-text">
+          <h3 class="work-title">Text Adventure Game</h3>
+          <p class="work-desc">
+            A decision-based console game where players navigate story paths using choices.
+          </p>
+          <p class="work-tech">Tech: Python</p>
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article class="work-card" aria-labelledby="workX">
+        <div class="work-text">
+          <h3 class="work-title">Movie Ticket Booking System</h3>
+          <p class="work-desc">
+            A Java-based ticket booking system supporting multiple shows, pricing tiers,
+            booking storage, and a basic front-end mockup.
+          </p>
+          <p class="work-tech">Tech: Java · JavaFX · File Handling</p>
+        </div>
+      </article>
+
+    </div> <!-- grid end -->
+
+  </div>
+</section>
+
+    <section id="contact" class="section contact-buffalo">
+  <div class="container">
+
+    <h2 class="buffalo-title">Contact Me</h2>
+    <p class="buffalo-sub">Get in touch with me to get the ball rolling</p>
+
+    <div class="buffalo-icons">
+
+      <!-- Email -->
+      <div class="buffalo-item">
+        <div class="icon-circle">📧</div>
+        <div class="label">EMAIL</div>
+        <a href="mailto:noorasyrajudeen12@gmail.com" class="value">noorasyrajudeen12@gmail.com</a>
+      </div>
+
+      <!-- Phone -->
+      <div class="buffalo-item">
+        <div class="icon-circle">📞</div>
+        <div class="label">PHONE</div>
+        <a href="tel:+917736098527" class="value">+91 7736098527</a>
+      </div>
+
+      <!-- LinkedIn -->
+      <div class="buffalo-item">
+        <div class="icon-circle">🔗</div>
+        <div class="label">LINKEDIN</div>
+        <a href="https://www.linkedin.com/in/noora-syrajudeen-8b81b8289/" target="_blank" rel="noopener" class="value">Visit Profile</a>
+
+
+      </div>
+
+      <!-- GitHub -->
+      <div class="buffalo-item">
+        <div class="icon-circle">💻</div>
+        <div class="label">GITHUB</div>
+  <a href="https://github.com/noora0209" target="_blank" rel="noopener" class="value">View Work</a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+
+  </main>
+
+</body>
+</html>
